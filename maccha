@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+
+    <title>HTML</title>
+
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="dist/reset.css">
+    <link rel="stylesheet" href="dist/reveal.css">
+    <link rel="stylesheet" href="dist/theme/black.css" id="theme">
+    <!-- FontAwesomeを使う -->
+    <link href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome-animation/0.0.10/font-awesome-animation.css" type="text/css" media="all" />
+
+    <!-- Theme used for syntax highlighting of code -->
+    <link rel="stylesheet" href="plugin/highlight/zenburn.css" id="highlight-theme">
+
+  </head>
+
+  <body>
+    <div class="reveal">
+      <!-- Any section element inside of this container is displayed as a slide -->
+      <div class="slides">
+
+        <section>
+			<h1><center>緑茶 &#127861;</center></h1>
+			<p>日本人である私たちの暮らしに身近な飲み物の一つ、緑茶。実はいくつもある日本茶の総称であることをご存知でしょうか。</p>
+        </section>
+
+        <section>
+			<p></p>
+			
+			<section>
+			</section>
+        </section>
+        
+        <section>
+          <section>
+          </section>
+        </section>
+
+        <section>
+        </section>
+				
+        <section>
+        </section>
+
+      </div>
+    </div>
+    
+    <script src="dist/reveal.js"></script>
+	<script src="plugin/zoom/zoom.js"></script>
+	<script src="plugin/notes/notes.js"></script>
+	<script src="plugin/search/search.js"></script>
+	<script src="plugin/markdown/markdown.js"></script>
+	<script src="plugin/highlight/highlight.js"></script>
+    
+    <script>
+     // Also available as an ES module, see:
+     // https://revealjs.com/initialization/
+     Reveal.initialize({
+       controls: true,
+       progress: true,
+       center: true,
+       hash: true,
+       transition: 'convex',
+       // Learn about plugins: https://revealjs.com/plugins/
+       plugins: [ RevealZoom, RevealNotes, RevealSearch, RevealMarkdown, RevealHighlight ]
+     });
+    </script>
+  </body>
+</html>
